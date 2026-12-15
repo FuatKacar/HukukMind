@@ -1,0 +1,44 @@
+# Yerel yapılandırma ve gizli bilgiler
+.env
+.env.*
+.envrc
+!.env.example
+*.pem
+*.p12
+*.key
+*.pfx
+*.crt
+# Yerel veriler ve indeksler
+*.jsonl
+!backend/anayasa_final.jsonl
+*.parquet
+*.arrow
+*.csv
+*.sqlite*
+*.db
+*.dump
+*.sql
+*.bak
+*.zip
+*.tar*
+*.gz
+*.7z
+data/
+pgdata/
+chroma_legal_db*/
+# Kurulum, günlükler ve editörler
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.next/
+*.log
+*.tsbuildinfo
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+# Environments
+# .env gizli anahtar içerir; şablon .env.example izlenir.
+.env
+!.env.example
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+# Varsayılan konumlar artık repo dışında (bkz. .env PGDATA / CHROMA_PERSIST_DIR);
+# yine de yanlışlıkla burada oluşturulurlarsa commit edilmesinler.
+pgdata/
+chroma_legal_db/
+*_cases.sqlite3*
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and test files
+.pytest_cache/
+.coverage
+htmlcov/
